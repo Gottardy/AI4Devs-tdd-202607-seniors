@@ -25,4 +25,9 @@ yarn-error.log*
 .idea
 .vscode
 
+# agent skills (npx skills add)
+**/.agents
+**/.claude
+**/skills-lock.json
+
 # .env
